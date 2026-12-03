@@ -1,0 +1,50 @@
+semente: 42
+
+periodo:
+  inicio: "2020-01"
+  fim: "2025-12"
+  experimento_inicio: "2025-07"
+
+escala:
+  clientes_iniciais: 12000
+  novos_clientes_mes: 220
+  assessores_iniciais: 40
+
+assessores:
+  qualidade_beta: [5, 3]
+  capacidade_contatos_mes: [90, 160]
+  prob_saida_mes: 0.006
+  prob_contratacao_mes: 0.5
+  prob_cliente_acompanhar: 0.12
+
+clientes:
+  patrimonio_mediana: 180000
+  patrimonio_sigma: 1.25
+  idade_min: 22
+  idade_max: 88
+
+satisfacao:
+  persistencia: 0.86
+  peso_rentabilidade: 9.0
+  peso_contato: 0.18
+  peso_meses_sem_contato: 0.035
+  peso_reclamacao: 0.55
+  choque_troca_assessor: 0.7
+  ruido: 0.22
+
+churn:
+  base_concorrente: -4.9
+  sensibilidade_satisfacao: 1.35
+  efeito_oferta_concorrente: 1.6
+  base_liquidez: -7.6
+  base_sucessao: -10.5
+  meses_transferencia: [1, 4]
+
+retencao:
+  taxa_acao_rotina: 0.035
+  experimento_fracao_elegivel: 0.50
+  custo:
+    ligacao: 0
+    revisao_carteira: 350
+    isencao_taxa: 0
+  duracao_isencao_meses: 6
